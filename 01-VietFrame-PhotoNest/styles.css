@@ -32,7 +32,7 @@ body {
 }
 
 h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Cambria, "Times New Roman", serif;
   letter-spacing: -0.01em;
 }
 
@@ -102,7 +102,7 @@ label:focus-visible {
 
 .brand-text strong {
   display: block;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Cambria, "Times New Roman", serif;
   font-size: 19px;
   line-height: 1.1;
 }
@@ -291,7 +291,7 @@ label:focus-visible {
 
 .hero-tag strong {
   display: block;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Cambria, "Times New Roman", serif;
   font-size: 16px;
 }
 
