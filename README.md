@@ -1,4 +1,4 @@
-# StudyTrack — Quản lý Công việc & Deadline Học tập (PHPLab03 / WDLab03)
+# PHPLab03 / WDLab03 — HTML & CSS Management Applications
 
 - **Sinh viên thực hiện:** Phạm Quốc Thịnh
 - **MSSV:** 24110247
@@ -9,26 +9,32 @@
 
 ```text
 PHPLab03/
-├── index.html               # Giao diện chính StudyTrack (10 bản ghi, lọc :checked, bảng lịch nộp, modal :target, form)
-├── styles.css               # Stylesheet CSS thuần (biến :root, Grid, Flexbox, sticky, responsive)
-├── form-result.html         # Trang xác nhận tĩnh sau khi submit biểu mẫu (method="get")
-├── README.md                # Tài liệu mô tả và hướng dẫn chạy
-└── assets/                  # 05 ảnh SVG cục bộ tự tạo
-    ├── hero-board.svg
-    ├── cat-lab.svg
-    ├── cat-project.svg
-    ├── cat-exam.svg
-    └── cat-research.svg
+├── index.html                        # Trang cổng mở nhanh 2 ứng dụng
+├── styles.css                        # Stylesheet trang cổng
+├── README.md                         # Tài liệu mô tả dự án
+├── 01-VietFrame-PhotoNest/           # Phần 1 (30%): Cá nhân hóa từ PhotoNest
+│   ├── index.html
+│   ├── styles.css
+│   ├── form-result.html
+│   └── assets/                       # 10 ảnh SVG kiến trúc & phong cảnh Việt Nam
+└── 02-StudyTrack-Manager/            # Phần 2 (35%): Ứng dụng quản lý mới StudyTrack
+    ├── index.html
+    ├── styles.css
+    ├── form-result.html
+    └── assets/                       # 05 ảnh SVG minh họa giao diện & 4 nhóm học phần
 ```
 
 ## Hướng dẫn chạy thử
 
 1. **Chạy trực tiếp ngoại tuyến (`file://`):**
-   - Mở trực tiếp `C:\xampp\htdocs\PHPLab03\index.html` bằng Chrome hoặc Edge.
+   - Mở `01-VietFrame-PhotoNest/index.html` hoặc `02-StudyTrack-Manager/index.html` bằng Chrome/Edge.
 2. **Chạy qua XAMPP (`localhost`):**
-   - Khởi động Apache trong XAMPP và truy cập `http://localhost/PHPLab03/`.
+   - Khởi động Apache trong XAMPP và truy cập:
+     - Trang cổng: `http://localhost/PHPLab03/`
+     - Phần 1 (VietFrame): `http://localhost/PHPLab03/01-VietFrame-PhotoNest/`
+     - Phần 2 (StudyTrack): `http://localhost/PHPLab03/02-StudyTrack-Manager/`
 
 ## Giới hạn kỹ thuật
 
-- Biểu mẫu sử dụng `action="form-result.html" method="get"` kèm HTML5 validation (`required`, `minlength`, `maxlength`, `min`, `max`, `type="date"`, `type="number"`).
-- Trang `form-result.html` hiển thị thông báo **"Đã ghi nhận thông tin!"** mang tính xác nhận tĩnh; dữ liệu không được lưu vào danh sách hay cơ sở dữ liệu (số lượng bản ghi luôn giữ nguyên 10).
+- Các biểu mẫu sử dụng `action="form-result.html" method="get"` cùng kiểm tra hợp lệ HTML5 (`required`, `minlength`, `maxlength`, `min`, `max`, `type="date"`, `type="number"`).
+- Trang `form-result.html` hiển thị thông báo **"Đã ghi nhận thông tin!"** mang tính xác nhận tĩnh; dữ liệu không được lưu vào thư viện hay danh sách vì không dùng JavaScript, backend hay cơ sở dữ liệu.
